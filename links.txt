@@ -1,0 +1,17 @@
+Live Now: https://raw.githubusercontent.com/USERNAME/sports-covers/main/live.webp
+Today: https://raw.githubusercontent.com/USERNAME/sports-covers/main/today.webp
+Recaps: https://raw.githubusercontent.com/USERNAME/sports-covers/main/recaps.webp
+Football: https://raw.githubusercontent.com/USERNAME/sports-covers/main/football.webp
+Basketball: https://raw.githubusercontent.com/USERNAME/sports-covers/main/basketball.webp
+Hockey: https://raw.githubusercontent.com/USERNAME/sports-covers/main/hockey.webp
+Baseball: https://raw.githubusercontent.com/USERNAME/sports-covers/main/baseball.webp
+Motor Sports: https://raw.githubusercontent.com/USERNAME/sports-covers/main/motorsports.webp
+Fight: https://raw.githubusercontent.com/USERNAME/sports-covers/main/fight.webp
+Tennis: https://raw.githubusercontent.com/USERNAME/sports-covers/main/tennis.webp
+Rugby: https://raw.githubusercontent.com/USERNAME/sports-covers/main/rugby.webp
+Golf: https://raw.githubusercontent.com/USERNAME/sports-covers/main/golf.webp
+Billiards: https://raw.githubusercontent.com/USERNAME/sports-covers/main/billiards.webp
+AFL: https://raw.githubusercontent.com/USERNAME/sports-covers/main/afl.webp
+Darts: https://raw.githubusercontent.com/USERNAME/sports-covers/main/darts.webp
+Cricket: https://raw.githubusercontent.com/USERNAME/sports-covers/main/cricket.webp
+Other: https://raw.githubusercontent.com/USERNAME/sports-covers/main/other.webp
